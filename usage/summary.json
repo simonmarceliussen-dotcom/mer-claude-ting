@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-17T13:13:47.979Z",
+  "updated": "2026-12-17T13:14:11.596Z",
   "timezone": "Europe/Oslo",
   "since": "2026-09-24",
   "sessions": 14,
   "totals": {
-    "tokens": 880775265,
-    "input": 2706168,
-    "output": 6203163,
-    "cacheWrite": 20944388,
-    "cacheRead": 850921546,
-    "costUSD": 497.1
+    "tokens": 880966805,
+    "input": 2706174,
+    "output": 6203861,
+    "cacheWrite": 20949421,
+    "cacheRead": 851107349,
+    "costUSD": 497.19
   },
   "models": [
     {
       "id": "claude-opus-5-5",
       "label": "Opus 5.5",
-      "tokens": 805825955,
-      "input": 34594,
-      "output": 5159369,
-      "cacheWrite": 17246142,
-      "cacheRead": 783385850,
-      "costUSD": 397.97
+      "tokens": 806017495,
+      "input": 34600,
+      "output": 5160067,
+      "cacheWrite": 17251175,
+      "cacheRead": 783571653,
+      "costUSD": 398.06
     },
     {
       "id": "claude-fable-5-2",
@@ -46,9 +46,9 @@
   "weeks": [
     {
       "start": "2026-12-14",
-      "tokens": 294208805,
+      "tokens": 294400345,
       "byModel": {
-        "claude-opus-5-5": 293246930,
+        "claude-opus-5-5": 293438470,
         "claude-haiku-5-5": 961875
       }
     },
