@@ -9,6 +9,8 @@ A snapshot holds the cumulative token usage of one claude.ai Claude Code session
 
 The build subtracts consecutive snapshots of a session, so adding the same snapshot twice never counts anything twice. Tokens known only from a session total show as "Not split by model" until a later per-model snapshot covers them.
 
+Sessions whose id starts with `local:` are Claude Code sessions on the owner's own computer. `scripts/collect-local.mjs` adds them from Claude Code's local logs when run on that computer. A cloud update leaves them alone.
+
 ## Updating the numbers
 
 Run this from a normal Claude session that has this repo attached. Scheduled tasks cannot do it: their sessions do not get the tools that read session history.

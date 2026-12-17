@@ -39,6 +39,18 @@ Updated 17 Dec 2026 from 3 sessions.
 
 Each Claude Code session on claude.ai keeps a running count of its tokens, and records them per model whenever a turn finishes. To refresh the card, open a Claude session with this repo and say "update my token usage". It copies those counts into `usage/snapshots.jsonl` and runs `node scripts/build.mjs`, which draws the cards and fills in the tables above. Only numbers are stored here, never conversation text. The steps are in [CLAUDE.md](CLAUDE.md).
 
+### Counting Claude Code on your own computer
+
+Sessions that run on your own computer keep their logs there, so the cloud update can't see them. `scripts/collect-local.mjs` reads the token counts from those logs, never the conversations, and adds them to the card. It needs Node.js and a copy of this repo on that computer:
+
+```bash
+git clone https://github.com/simonmarceliussen-dotcom/mer-claude-ting
+cd mer-claude-ting
+node scripts/collect-local.mjs --push
+```
+
+Run the last command again whenever you want to add new local usage. Running it twice never counts anything twice. The logs leave out a few small background calls Claude Code makes, so local numbers come out about 10% lower than what was really used.
+
 ### Use it somewhere else
 
 Paste this into any README, for example your profile README, to show a small badge:
