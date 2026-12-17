@@ -1,44 +1,55 @@
 {
-  "updated": "2026-12-17T11:47:53.663Z",
+  "updated": "2026-12-17T13:13:47.979Z",
   "timezone": "Europe/Oslo",
-  "since": "2026-11-02",
-  "sessions": 3,
+  "since": "2026-09-24",
+  "sessions": 14,
   "totals": {
-    "tokens": 296883797,
-    "input": 2703358,
-    "output": 1831385,
-    "cacheWrite": 9764306,
-    "cacheRead": 282584748,
-    "costUSD": 169.4
+    "tokens": 880775265,
+    "input": 2706168,
+    "output": 6203163,
+    "cacheWrite": 20944388,
+    "cacheRead": 850921546,
+    "costUSD": 497.1
   },
   "models": [
     {
       "id": "claude-opus-5-5",
       "label": "Opus 5.5",
-      "tokens": 293965603,
-      "input": 32196,
-      "output": 1634068,
-      "cacheWrite": 9747609,
-      "cacheRead": 282551730,
-      "costUSD": 167.3
+      "tokens": 805825955,
+      "input": 34594,
+      "output": 5159369,
+      "cacheWrite": 17246142,
+      "cacheRead": 783385850,
+      "costUSD": 397.97
+    },
+    {
+      "id": "claude-fable-5-2",
+      "label": "Fable 5.2",
+      "tokens": 70966015,
+      "input": 340,
+      "output": 796331,
+      "cacheWrite": 3230888,
+      "cacheRead": 66938456,
+      "costUSD": 96.94
     },
     {
       "id": "claude-haiku-5-5",
       "label": "Haiku 5.5",
-      "tokens": 2918194,
-      "input": 2671162,
-      "output": 197317,
-      "cacheWrite": 16697,
-      "cacheRead": 33018,
-      "costUSD": 2.1
+      "tokens": 3983295,
+      "input": 2671234,
+      "output": 247463,
+      "cacheWrite": 467358,
+      "cacheRead": 597240,
+      "costUSD": 2.19
     }
   ],
   "weeks": [
     {
       "start": "2026-12-14",
-      "tokens": 12154984,
+      "tokens": 294208805,
       "byModel": {
-        "claude-opus-5-5": 12154984
+        "claude-opus-5-5": 293246930,
+        "claude-haiku-5-5": 961875
       }
     },
     {
@@ -50,26 +61,48 @@
     },
     {
       "start": "2026-11-30",
-      "tokens": 6260742,
+      "tokens": 190056000,
       "byModel": {
-        "claude-opus-5-5": 6260742
+        "claude-opus-5-5": 190056000
       }
     },
     {
       "start": "2026-11-23",
-      "tokens": 134500409,
+      "tokens": 144608409,
       "byModel": {
-        "claude-haiku-5-5": 394414,
-        "claude-opus-5-5": 134105995,
+        "claude-haiku-5-5": 497640,
+        "claude-opus-5-5": 144110769,
         "unsplit": 0
       }
     },
     {
+      "start": "2026-11-16",
+      "tokens": 1875134,
+      "byModel": {
+        "claude-opus-5-5": 502704,
+        "claude-fable-5-2": 1372430
+      }
+    },
+    {
+      "start": "2026-11-09",
+      "tokens": 69593585,
+      "byModel": {
+        "claude-fable-5-2": 69593585
+      }
+    },
+    {
       "start": "2026-11-02",
-      "tokens": 140430358,
+      "tokens": 141714255,
       "byModel": {
         "claude-haiku-5-5": 2523780,
-        "claude-opus-5-5": 137906578
+        "claude-opus-5-5": 139190475
+      }
+    },
+    {
+      "start": "2026-09-21",
+      "tokens": 35181773,
+      "byModel": {
+        "claude-opus-5-5": 35181773
       }
     }
   ]
