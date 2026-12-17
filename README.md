@@ -50,7 +50,7 @@ cd mer-claude-ting
 node scripts/collect-local.mjs --push
 ```
 
-Run the last command again whenever you want to add new local usage. Running it twice never counts anything twice. The logs leave out a few small background calls Claude Code makes, so local numbers come out about 10% lower than what was really used.
+Run the last command again whenever you want to add new local usage, or let your computer run it on a schedule, for example every Saturday morning just before the cloud update. It uses no Claude usage, and running it twice never counts anything twice. The logs leave out a few small background calls Claude Code makes, so local numbers come out about 10% lower than what was really used.
 
 ### Use it somewhere else
 

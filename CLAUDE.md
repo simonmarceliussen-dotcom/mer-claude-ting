@@ -38,7 +38,7 @@ Run this from a normal Claude session that has this repo attached. Scheduled tas
 
    `<created_at>` is the session's `created_at` from `list_sessions`. The script prints `added` or `unchanged`.
 5. Run `node scripts/build.mjs`. It must print a line that starts with `ok:`. If it says a number was copied wrong, compare that line of `usage/snapshots.jsonl` with its source and fix the line.
-6. Commit everything that changed with the message `Update token usage` and push to `main`.
+6. Commit everything that changed with the message `Update token usage` and push to `main`. If the push is rejected because the owner's computer pushed first (it runs `scripts/collect-local.mjs --push` on Saturday mornings), run `git fetch origin` and `git reset --keep origin/main`, repeat the helper commands from step 4 (duplicates are skipped), then steps 5 and 6 again.
 
 ## Rules
 

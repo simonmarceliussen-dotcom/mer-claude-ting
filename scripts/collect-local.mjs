@@ -17,6 +17,10 @@
  * Costs use Anthropic's list prices for the API (PRICES below). A model that
  * is not in the list still counts its tokens, but not a cost.
  *
+ * With --push it can run unattended, for example every Saturday. If the cloud
+ * update pushes while it runs, it starts over from the newest version, so the
+ * two never have to merge.
+ *
  * Options: --dir <path> reads logs from another folder, --include-remote also
  * counts cloud transcripts (only for testing).
  *
@@ -32,6 +36,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SNAPSHOTS = path.join(ROOT, 'usage', 'snapshots.jsonl');
 const CONFIG = path.join(ROOT, 'usage', 'config.json');
+const GENERATED = ['usage', 'cards', 'README.md'];
 
 // Dollars per million tokens: input, output, 5-minute cache write, 1-hour
 // cache write, cache read. Anthropic's list prices, November 2026. They match
@@ -159,26 +164,18 @@ function snapshotsFrom(calls, timeZone) {
   return { snapshots: out, unknown: [...unknown] };
 }
 
-function git(args, capture = false) {
-  return execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', stdio: capture ? ['ignore', 'pipe', 'inherit'] : 'inherit' });
-}
-
-async function main() {
-  const opt = options();
-  const timeZone = (fs.existsSync(CONFIG) && JSON.parse(fs.readFileSync(CONFIG, 'utf8')).timezone) || 'Europe/Oslo';
-  const dirs = logDirs(opt.dir);
-  if (!dirs.length) fail('found no Claude Code logs on this computer (looked for ~/.claude/projects and ~/.config/claude/projects)');
-  if (opt.push) git(['pull', '--rebase', '--autostash', '--quiet']);
-
+/** Reads the logs and appends the snapshots that usage/snapshots.jsonl does not have yet. */
+async function collect(opt, timeZone, dirs, report) {
   const { calls, remoteSkipped } = await readCalls(dirs, opt.includeRemote);
   const { snapshots, unknown } = snapshotsFrom(calls, timeZone);
-  const sessions = new Set(snapshots.map((s) => s.session));
-  const tokens = calls.reduce((a, c) => a + (c.usage.input_tokens || 0) + (c.usage.output_tokens || 0)
-    + (c.usage.cache_creation_input_tokens || 0) + (c.usage.cache_read_input_tokens || 0), 0);
-  console.log(`found ${calls.length} API calls in ${sessions.size} local sessions, ${new Intl.NumberFormat('en-US').format(tokens)} tokens`);
-  if (remoteSkipped) console.log(`skipped ${remoteSkipped} lines from cloud sessions (the cloud update counts those)`);
-  if (unknown.length) console.log(`no price known for ${unknown.join(', ')}: tokens counted, cost not`);
-
+  if (report) {
+    const sessions = new Set(snapshots.map((s) => s.session));
+    const tokens = calls.reduce((a, c) => a + (c.usage.input_tokens || 0) + (c.usage.output_tokens || 0)
+      + (c.usage.cache_creation_input_tokens || 0) + (c.usage.cache_read_input_tokens || 0), 0);
+    console.log(`found ${calls.length} API calls in ${sessions.size} local sessions, ${new Intl.NumberFormat('en-US').format(tokens)} tokens`);
+    if (remoteSkipped) console.log(`skipped ${remoteSkipped} lines from cloud sessions (the cloud update counts those)`);
+    if (unknown.length) console.log(`no price known for ${unknown.join(', ')}: tokens counted, cost not`);
+  }
   const existing = fs.existsSync(SNAPSHOTS) ? fs.readFileSync(SNAPSHOTS, 'utf8') : '';
   const seen = new Set(existing.split('\n').filter((l) => l.trim()).map((l) => {
     try {
@@ -199,22 +196,44 @@ async function main() {
     fs.appendFileSync(SNAPSHOTS, sep + fresh.map((s) => `${JSON.stringify(s)}\n`).join(''));
   }
   console.log(`added ${fresh.length} new snapshots`);
-  if (!opt.push) return;
+}
 
-  execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'build.mjs')], { cwd: ROOT, stdio: 'inherit' });
-  git(['add', 'usage', 'cards', 'README.md']);
-  if (!git(['status', '--porcelain', '--', 'usage', 'cards', 'README.md'], true).trim()) {
-    console.log('nothing changed, nothing to push');
-    return;
+function git(args, capture = false) {
+  return execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', stdio: capture ? ['ignore', 'pipe', 'pipe'] : 'inherit' });
+}
+
+/** Rebuilds the card and pushes it. If main moved meanwhile, starts over from it. */
+async function publish(again) {
+  for (let attempt = 1; ; attempt += 1) {
+    execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'build.mjs')], { cwd: ROOT, stdio: 'inherit' });
+    git(['add', '--', ...GENERATED]);
+    if (!git(['status', '--porcelain', '--', ...GENERATED], true).trim()) {
+      console.log('nothing changed, nothing to push');
+      return;
+    }
+    git(['commit', '--quiet', '-m', 'Update token usage from this computer', '--', ...GENERATED]);
+    try {
+      git(['push', '--quiet'], true);
+      console.log('pushed: the card on GitHub now includes this computer');
+      return;
+    } catch (e) {
+      if (attempt >= 3) throw new Error(`push failed three times: ${String(e.stderr || e.message).trim()}`);
+      console.log('main moved while this ran, so starting over from the newest version');
+      git(['fetch', '--quiet', 'origin']);
+      git(['reset', '--quiet', '--keep', '@{u}']);
+      await again();
+    }
   }
-  git(['commit', '--quiet', '-m', 'Update token usage from this computer']);
-  try {
-    git(['push', '--quiet']);
-  } catch {
-    git(['pull', '--rebase', '--quiet']);
-    git(['push', '--quiet']);
-  }
-  console.log('pushed: the card on GitHub now includes this computer');
+}
+
+async function main() {
+  const opt = options();
+  const timeZone = (fs.existsSync(CONFIG) && JSON.parse(fs.readFileSync(CONFIG, 'utf8')).timezone) || 'Europe/Oslo';
+  const dirs = logDirs(opt.dir);
+  if (!dirs.length) fail('found no Claude Code logs on this computer (looked for ~/.claude/projects and ~/.config/claude/projects)');
+  if (opt.push && !opt.dryRun) git(['pull', '--rebase', '--autostash', '--quiet']);
+  await collect(opt, timeZone, dirs, true);
+  if (opt.push && !opt.dryRun) await publish(() => collect(opt, timeZone, dirs, false));
 }
 
 main().catch((e) => fail(e.message));
