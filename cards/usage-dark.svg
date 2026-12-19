@@ -1,44 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="476" viewBox="0 0 800 476" role="img" aria-labelledby="title desc">
-<title id="title">Claude token usage: 881M tokens since 24 Sep 2026</title>
-<desc id="desc">Opus 5.5 91.5%. Haiku 5.5 0.5%. Fable 5.2 8.1%. busiest week started 14 Dec 2026 with 294.4M tokens</desc>
+<title id="title">Claude token usage: 904.5M tokens since 24 Sep 2026</title>
+<desc id="desc">Opus 5.5 91.7%. Haiku 5.5 0.4%. Fable 5.2 7.8%. busiest week started 14 Dec 2026 with 318M tokens</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
 .t{fill:#f0f6fc}.m{fill:#9198a1}.n{font-variant-numeric:tabular-nums}
 </style>
 <rect x="0.5" y="0.5" width="799" height="475" rx="12" fill="#0d1117" stroke="#3d444d"/>
 <text x="28" y="44" class="t" font-size="16" font-weight="600">Claude token usage</text>
-<text x="772" y="44" class="m" font-size="12" text-anchor="end">Updated 17 Dec 2026</text>
-<text x="28" y="116" class="t" font-size="52" font-weight="600" letter-spacing="-0.5">881M</text>
-<text x="28" y="142" class="m" font-size="13">880,966,805 tokens since 24 Sep 2026</text>
+<text x="772" y="44" class="m" font-size="12" text-anchor="end">Updated 19 Dec 2026</text>
+<text x="28" y="116" class="t" font-size="52" font-weight="600" letter-spacing="-0.5">904.5M</text>
+<text x="28" y="142" class="m" font-size="13">904,519,433 tokens since 24 Sep 2026</text>
 <text x="340" y="82" class="m" font-size="12">Input</text>
 <text x="340" y="106" class="t" font-size="20" font-weight="600">2.71M</text>
 <text x="485" y="82" class="m" font-size="12">Output</text>
-<text x="485" y="106" class="t" font-size="20" font-weight="600">6.2M</text>
+<text x="485" y="106" class="t" font-size="20" font-weight="600">6.24M</text>
 <text x="630" y="82" class="m" font-size="12">Cache write</text>
-<text x="630" y="106" class="t" font-size="20" font-weight="600">20.9M</text>
+<text x="630" y="106" class="t" font-size="20" font-weight="600">21.7M</text>
 <text x="340" y="130" class="m" font-size="12">Cache read</text>
-<text x="340" y="154" class="t" font-size="20" font-weight="600">851.1M</text>
+<text x="340" y="154" class="t" font-size="20" font-weight="600">873.9M</text>
 <text x="485" y="130" class="m" font-size="12">At API prices</text>
-<text x="485" y="154" class="t" font-size="20" font-weight="600">$497.19</text>
+<text x="485" y="154" class="t" font-size="20" font-weight="600">$508.40</text>
 <text x="630" y="130" class="m" font-size="12">Sessions</text>
 <text x="630" y="154" class="t" font-size="20" font-weight="600">14</text>
 <path d="M28 180.5H772" stroke="#21262d"/>
 <text x="28" y="208" class="t" font-size="13" font-weight="600">By model</text>
 <clipPath id="bar"><rect x="28" y="220" width="744" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="28" y="220" width="677.04" height="8" fill="#e76624"/>
-<rect x="707.04" y="220" width="3.35" height="8" fill="#00a888"/>
-<rect x="712.39" y="220" width="59.61" height="8" fill="#6e7681"/>
+<rect x="28" y="220" width="678.68" height="8" fill="#e76624"/>
+<rect x="708.68" y="220" width="3.26" height="8" fill="#00a888"/>
+<rect x="713.94" y="220" width="58.06" height="8" fill="#6e7681"/>
 </g>
 <rect x="28" y="241" width="10" height="10" rx="2" fill="#e76624"/>
 <text x="44" y="250" class="t" font-size="13">Opus 5.5</text>
-<text x="44" y="268" class="m" font-size="12">806M (91.5%)</text>
+<text x="44" y="268" class="m" font-size="12">829.6M (91.7%)</text>
 <rect x="214" y="241" width="10" height="10" rx="2" fill="#00a888"/>
 <text x="230" y="250" class="t" font-size="13">Haiku 5.5</text>
-<text x="230" y="268" class="m" font-size="12">3.98M (0.5%)</text>
+<text x="230" y="268" class="m" font-size="12">3.98M (0.4%)</text>
 <rect x="400" y="241" width="10" height="10" rx="2" fill="#6e7681"/>
 <text x="416" y="250" class="t" font-size="13">Fable 5.2</text>
-<text x="416" y="268" class="m" font-size="12">71M (8.1%)</text>
+<text x="416" y="268" class="m" font-size="12">71M (7.8%)</text>
 <text x="28" y="306" class="t" font-size="13" font-weight="600">Tokens per week</text>
 <text x="772" y="306" class="m" font-size="12" text-anchor="end">Last 12 weeks</text>
 <path d="M70 386.5H772" stroke="#21262d"/>
@@ -61,8 +61,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <path d="M613.75 436 V401.98 A4 4 0 0 1 617.75 397.98 H633.75 A4 4 0 0 1 637.75 401.98 V436 Z" fill="#e76624"/>
 <text x="625.75" y="454" class="m" font-size="11" text-anchor="middle">30 Nov</text>
 <text x="684.25" y="454" class="m" font-size="11" text-anchor="middle">7 Dec</text>
-<path d="M730.75 436 V381.31 A4 4 0 0 1 734.75 377.31 H750.75 A4 4 0 0 1 754.75 381.31 V436 Z" fill="#e76624"/>
-<text x="742.75" y="371.31" class="t" font-size="12" font-weight="600" text-anchor="middle">294.4M</text>
+<path d="M730.75 436 V376.60 A4 4 0 0 1 734.75 372.60 H750.75 A4 4 0 0 1 754.75 376.60 V436 Z" fill="#e76624"/>
+<text x="742.75" y="366.6" class="t" font-size="12" font-weight="600" text-anchor="middle">318M</text>
 <text x="742.75" y="454" class="m" font-size="11" text-anchor="middle">14 Dec</text>
 <path d="M70 436.5H772" stroke="#3d444d"/>
 </svg>
