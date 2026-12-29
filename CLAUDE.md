@@ -16,7 +16,7 @@ Sessions whose id starts with `local:` are Claude Code sessions on the owner's o
 Run this from a normal Claude session that has this repo attached. Scheduled tasks cannot do it: their sessions do not get the tools that read session history.
 
 1. Run `node scripts/snapshot-from-events.mjs --status` to see each recorded session and the time of its newest snapshot.
-2. Call `list_sessions` with `mine: true` and `limit: 100`. Keep calling with `after_id` set to `last_id` while `has_more` is true.
+2. Call `list_sessions` with `mine: true` and `limit: 100`. Keep calling with `after_id` set to `last_id` while `has_more` is true. That list leaves out Cowork sessions, so also call `get_session` for each id in `extraSessions` in `usage/config.json`, and treat those sessions the same way below.
 3. A session needs a look if it is missing from the status list, or if its `updated_at` is more than 5 minutes after the time the status list shows for it.
 4. For each session that needs a look:
    - Call `get_session` with its `session_id`. If `external_metadata` has no `usage`, skip the session: nothing in it has finished yet. Otherwise copy its `updated_at` and the `usage` object exactly:
@@ -51,3 +51,5 @@ Run this from a normal Claude session that has this repo attached. Scheduled tas
 ## History before tracking started
 
 The session that ran from 2 to 8 Nov 2026 was backfilled from four snapshots. Its first snapshot covers everything from the session's start to 6 Nov, so that usage is known by week but not by day. Everything recorded after that is dated to the day.
+
+The Cowork session `session_01SaSL62LJ8CDdhSghtjHZVD` ran from 22 Dec 2026 but was first counted on 29 Dec, so all of its usage up to then sits in the week of 28 Dec.

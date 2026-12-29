@@ -5,21 +5,25 @@ ting for claude
 ## My Claude token usage
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cards/usage-dark-f8b7193f88.svg">
-  <source media="(prefers-color-scheme: light)" srcset="cards/usage-light-f8b7193f88.svg">
-  <img alt="Claude token usage card with total tokens, a split by model and tokens per week" src="cards/usage-light-f8b7193f88.svg" width="800">
+  <source media="(prefers-color-scheme: dark)" srcset="cards/usage-dark-da04fec3fa.svg">
+  <source media="(prefers-color-scheme: light)" srcset="cards/usage-light-da04fec3fa.svg">
+  <img alt="Claude token usage card with total tokens, a split by model and tokens per week" src="cards/usage-light-da04fec3fa.svg" width="800">
 </picture>
 
 <!-- usage:start -->
 | Model | Input | Output | Cache write | Cache read | Total | At API prices |
 |---|---:|---:|---:|---:|---:|---:|
-| Opus 5.5 | 38,986 | 5,198,143 | 18,708,232 | 810,995,159 | 834,940,520 | $415.98 |
+| Opus 5.6 | 140,613 | 5,948,744 | 76,402,754 | 893,068,211 | 975,560,322 | $697.57 |
+| Opus 5.5 | 38,998 | 5,201,588 | 19,447,878 | 815,020,171 | 839,708,635 | $422.77 |
 | Fable 5.2 | 340 | 796,331 | 3,230,888 | 66,938,456 | 70,966,015 | $96.94 |
-| Haiku 5.5 | 2,671,234 | 247,463 | 467,358 | 597,240 | 3,983,295 | $2.19 |
-| **All models** | **2,710,560** | **6,241,937** | **22,406,478** | **878,530,855** | **909,889,830** | **$515.11** |
+| Haiku 5.5 | 9,230,791 | 748,615 | 467,358 | 597,240 | 11,044,004 | $3.09 |
+| Sonnet 5.6 | 28 | 16,929 | 121,941 | 1,056,201 | 1,195,099 | $0.58 |
+| **All models** | **9,410,770** | **12,712,207** | **99,670,819** | **1,776,680,279** | **1,898,474,075** | **$1,220.96** |
 
 | Week starting | Tokens |
 |---|---:|
+| 28 Dec 2026 | 983,816,130 |
+| 21 Dec 2026 | 4,768,115 |
 | 14 Dec 2026 | 323,323,370 |
 | 7 Dec 2026 | 3,537,304 |
 | 30 Nov 2026 | 190,056,000 |
@@ -29,7 +33,7 @@ ting for claude
 | 2 Nov 2026 | 141,714,255 |
 | 21 Sep 2026 | 35,181,773 |
 
-Updated 26 Dec 2026 from 14 sessions.
+Updated 29 Dec 2026 from 15 sessions.
 <!-- usage:end -->
 
 ### What the numbers mean

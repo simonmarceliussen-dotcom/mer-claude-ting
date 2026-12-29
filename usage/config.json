@@ -1,5 +1,8 @@
 {
   "timezone": "Europe/Oslo",
   "title": "Claude token usage",
-  "weeks": 12
+  "weeks": 12,
+  "extraSessions": [
+    "session_01SaSL62LJ8CDdhSghtjHZVD"
+  ]
 }
