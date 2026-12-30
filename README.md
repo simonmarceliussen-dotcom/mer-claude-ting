@@ -5,24 +5,24 @@ ting for claude
 ## My Claude token usage
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cards/usage-dark-da04fec3fa.svg">
-  <source media="(prefers-color-scheme: light)" srcset="cards/usage-light-da04fec3fa.svg">
-  <img alt="Claude token usage card with total tokens, a split by model and tokens per week" src="cards/usage-light-da04fec3fa.svg" width="800">
+  <source media="(prefers-color-scheme: dark)" srcset="cards/usage-dark-c8f90b2e1a.svg">
+  <source media="(prefers-color-scheme: light)" srcset="cards/usage-light-c8f90b2e1a.svg">
+  <img alt="Claude token usage card with total tokens, a split by model and tokens per week" src="cards/usage-light-c8f90b2e1a.svg" width="800">
 </picture>
 
 <!-- usage:start -->
 | Model | Input | Output | Cache write | Cache read | Total | At API prices |
 |---|---:|---:|---:|---:|---:|---:|
-| Opus 5.6 | 140,613 | 5,948,744 | 76,402,754 | 893,068,211 | 975,560,322 | $697.57 |
-| Opus 5.5 | 38,998 | 5,201,588 | 19,447,878 | 815,020,171 | 839,708,635 | $422.77 |
+| Opus 5.6 | 143,109 | 6,370,060 | 79,142,614 | 916,627,633 | 1,002,283,416 | $724.74 |
+| Opus 5.5 | 39,549 | 5,213,155 | 20,218,951 | 819,982,005 | 845,453,660 | $430.17 |
 | Fable 5.2 | 340 | 796,331 | 3,230,888 | 66,938,456 | 70,966,015 | $96.94 |
-| Haiku 5.5 | 9,230,791 | 748,615 | 467,358 | 597,240 | 11,044,004 | $3.09 |
+| Haiku 5.5 | 9,399,484 | 760,490 | 467,358 | 597,240 | 11,224,572 | $3.11 |
 | Sonnet 5.6 | 28 | 16,929 | 121,941 | 1,056,201 | 1,195,099 | $0.58 |
-| **All models** | **9,410,770** | **12,712,207** | **99,670,819** | **1,776,680,279** | **1,898,474,075** | **$1,220.96** |
+| **All models** | **9,582,510** | **13,156,965** | **103,181,752** | **1,805,201,535** | **1,931,122,762** | **$1,255.54** |
 
 | Week starting | Tokens |
 |---|---:|
-| 28 Dec 2026 | 983,816,130 |
+| 28 Dec 2026 | 1,016,464,817 |
 | 21 Dec 2026 | 4,768,115 |
 | 14 Dec 2026 | 323,323,370 |
 | 7 Dec 2026 | 3,537,304 |
@@ -33,7 +33,7 @@ ting for claude
 | 2 Nov 2026 | 141,714,255 |
 | 21 Sep 2026 | 35,181,773 |
 
-Updated 29 Dec 2026 from 15 sessions.
+Updated 30 Dec 2026 from 15 sessions.
 <!-- usage:end -->
 
 ### What the numbers mean

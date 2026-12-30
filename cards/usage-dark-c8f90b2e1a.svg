@@ -1,45 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="476" viewBox="0 0 800 476" role="img" aria-labelledby="title desc">
-<title id="title">Claude token usage: 1.9B tokens since 24 Sep 2026</title>
-<desc id="desc">Opus 95.6%. Sonnet 5.6 &lt;0.1%. Haiku 5.5 0.6%. Fable 5.2 3.7%. busiest week started 28 Dec 2026 with 983.8M tokens</desc>
+<title id="title">Claude token usage: 1.93B tokens since 24 Sep 2026</title>
+<desc id="desc">Opus 95.7%. Sonnet 5.6 &lt;0.1%. Haiku 5.5 0.6%. Fable 5.2 3.7%. busiest week started 28 Dec 2026 with 1.02B tokens</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
 .t{fill:#f0f6fc}.m{fill:#9198a1}.n{font-variant-numeric:tabular-nums}
 </style>
 <rect x="0.5" y="0.5" width="799" height="475" rx="12" fill="#0d1117" stroke="#3d444d"/>
 <text x="28" y="44" class="t" font-size="16" font-weight="600">Claude token usage</text>
-<text x="772" y="44" class="m" font-size="12" text-anchor="end">Updated 29 Dec 2026</text>
-<text x="28" y="116" class="t" font-size="52" font-weight="600" letter-spacing="-0.5">1.9B</text>
-<text x="28" y="142" class="m" font-size="13">1,898,474,075 tokens since 24 Sep 2026</text>
+<text x="772" y="44" class="m" font-size="12" text-anchor="end">Updated 30 Dec 2026</text>
+<text x="28" y="116" class="t" font-size="52" font-weight="600" letter-spacing="-0.5">1.93B</text>
+<text x="28" y="142" class="m" font-size="13">1,931,122,762 tokens since 24 Sep 2026</text>
 <text x="340" y="82" class="m" font-size="12">Input</text>
-<text x="340" y="106" class="t" font-size="20" font-weight="600">9.41M</text>
+<text x="340" y="106" class="t" font-size="20" font-weight="600">9.58M</text>
 <text x="485" y="82" class="m" font-size="12">Output</text>
-<text x="485" y="106" class="t" font-size="20" font-weight="600">12.7M</text>
+<text x="485" y="106" class="t" font-size="20" font-weight="600">13.2M</text>
 <text x="630" y="82" class="m" font-size="12">Cache write</text>
-<text x="630" y="106" class="t" font-size="20" font-weight="600">99.7M</text>
+<text x="630" y="106" class="t" font-size="20" font-weight="600">103.2M</text>
 <text x="340" y="130" class="m" font-size="12">Cache read</text>
-<text x="340" y="154" class="t" font-size="20" font-weight="600">1.78B</text>
+<text x="340" y="154" class="t" font-size="20" font-weight="600">1.81B</text>
 <text x="485" y="130" class="m" font-size="12">At API prices</text>
-<text x="485" y="154" class="t" font-size="20" font-weight="600">$1,220.96</text>
+<text x="485" y="154" class="t" font-size="20" font-weight="600">$1,255.54</text>
 <text x="630" y="130" class="m" font-size="12">Sessions</text>
 <text x="630" y="154" class="t" font-size="20" font-weight="600">15</text>
 <path d="M28 180.5H772" stroke="#21262d"/>
 <text x="28" y="208" class="t" font-size="13" font-weight="600">By model</text>
 <clipPath id="bar"><rect x="28" y="220" width="744" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="28" y="220" width="703.12" height="8" fill="#e76624"/>
-<rect x="733.12" y="220" width="3" height="8" fill="#338ced"/>
-<rect x="738.12" y="220" width="4.29" height="8" fill="#00a888"/>
-<rect x="744.41" y="220" width="27.59" height="8" fill="#6e7681"/>
+<rect x="28" y="220" width="703.59" height="8" fill="#e76624"/>
+<rect x="733.59" y="220" width="3" height="8" fill="#338ced"/>
+<rect x="738.59" y="220" width="4.29" height="8" fill="#00a888"/>
+<rect x="744.88" y="220" width="27.12" height="8" fill="#6e7681"/>
 </g>
 <rect x="28" y="241" width="10" height="10" rx="2" fill="#e76624"/>
 <text x="44" y="250" class="t" font-size="13">Opus</text>
-<text x="44" y="268" class="m" font-size="12">1.82B (95.6%)</text>
+<text x="44" y="268" class="m" font-size="12">1.85B (95.7%)</text>
 <rect x="214" y="241" width="10" height="10" rx="2" fill="#338ced"/>
 <text x="230" y="250" class="t" font-size="13">Sonnet 5.6</text>
 <text x="230" y="268" class="m" font-size="12">1.2M (&lt;0.1%)</text>
 <rect x="400" y="241" width="10" height="10" rx="2" fill="#00a888"/>
 <text x="416" y="250" class="t" font-size="13">Haiku 5.5</text>
-<text x="416" y="268" class="m" font-size="12">11M (0.6%)</text>
+<text x="416" y="268" class="m" font-size="12">11.2M (0.6%)</text>
 <rect x="586" y="241" width="10" height="10" rx="2" fill="#6e7681"/>
 <text x="602" y="250" class="t" font-size="13">Fable 5.2</text>
 <text x="602" y="268" class="m" font-size="12">71M (3.7%)</text>
@@ -48,26 +48,26 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <path d="M70 386.5H772" stroke="#21262d"/>
 <path d="M70 336.5H772" stroke="#21262d"/>
 <text x="62" y="440" class="m n" font-size="11" text-anchor="end">0</text>
-<text x="62" y="390" class="m n" font-size="11" text-anchor="end">500M</text>
-<text x="62" y="340" class="m n" font-size="11" text-anchor="end">1B</text>
+<text x="62" y="390" class="m n" font-size="11" text-anchor="end">1B</text>
+<text x="62" y="340" class="m n" font-size="11" text-anchor="end">2B</text>
 <text x="99.25" y="454" class="m" font-size="11" text-anchor="middle">12 Oct</text>
 <text x="157.75" y="454" class="m" font-size="11" text-anchor="middle">19 Oct</text>
 <text x="216.25" y="454" class="m" font-size="11" text-anchor="middle">26 Oct</text>
-<path d="M262.75 436 V426.08 A4 4 0 0 1 266.75 422.08 H282.75 A4 4 0 0 1 286.75 426.08 V436 Z" fill="#e76624"/>
+<path d="M262.75 436 V433.04 A4 4 0 0 1 266.75 429.04 H282.75 A4 4 0 0 1 286.75 433.04 V436 Z" fill="#e76624"/>
 <text x="274.75" y="454" class="m" font-size="11" text-anchor="middle">2 Nov</text>
-<path d="M321.25 436 V433.04 A4 4 0 0 1 325.25 429.04 H341.25 A4 4 0 0 1 345.25 433.04 V436 Z" fill="#6e7681"/>
+<path d="M321.25 436 V436 A3.47 3.47 0 0 1 324.72 432.52 H341.77 A3.47 3.47 0 0 1 345.25 436 V436 Z" fill="#6e7681"/>
 <text x="333.25" y="454" class="m" font-size="11" text-anchor="middle">9 Nov</text>
 <text x="391.75" y="454" class="m" font-size="11" text-anchor="middle">16 Nov</text>
-<path d="M438.25 436 V425.58 A4 4 0 0 1 442.25 421.58 H458.25 A4 4 0 0 1 462.25 425.58 V436 Z" fill="#e76624"/>
+<path d="M438.25 436 V432.79 A4 4 0 0 1 442.25 428.79 H458.25 A4 4 0 0 1 462.25 432.79 V436 Z" fill="#e76624"/>
 <text x="450.25" y="454" class="m" font-size="11" text-anchor="middle">23 Nov</text>
-<path d="M496.75 436 V420.99 A4 4 0 0 1 500.75 416.99 H516.75 A4 4 0 0 1 520.75 420.99 V436 Z" fill="#e76624"/>
+<path d="M496.75 436 V430.49 A4 4 0 0 1 500.75 426.49 H516.75 A4 4 0 0 1 520.75 430.49 V436 Z" fill="#e76624"/>
 <text x="508.75" y="454" class="m" font-size="11" text-anchor="middle">30 Nov</text>
 <text x="567.25" y="454" class="m" font-size="11" text-anchor="middle">7 Dec</text>
-<path d="M613.75 436 V407.76 A4 4 0 0 1 617.75 403.76 H633.75 A4 4 0 0 1 637.75 407.76 V436 Z" fill="#e76624"/>
+<path d="M613.75 436 V423.88 A4 4 0 0 1 617.75 419.88 H633.75 A4 4 0 0 1 637.75 423.88 V436 Z" fill="#e76624"/>
 <text x="625.75" y="454" class="m" font-size="11" text-anchor="middle">14 Dec</text>
 <text x="684.25" y="454" class="m" font-size="11" text-anchor="middle">21 Dec</text>
-<path d="M730.75 436 V342.44 A4 4 0 0 1 734.75 338.44 H750.75 A4 4 0 0 1 754.75 342.44 V436 Z" fill="#e76624"/>
-<text x="742.75" y="332.44" class="t" font-size="12" font-weight="600" text-anchor="middle">983.8M</text>
+<path d="M730.75 436 V389.59 A4 4 0 0 1 734.75 385.59 H750.75 A4 4 0 0 1 754.75 389.59 V436 Z" fill="#e76624"/>
+<text x="742.75" y="379.6" class="t" font-size="12" font-weight="600" text-anchor="middle">1.02B</text>
 <text x="742.75" y="454" class="m" font-size="11" text-anchor="middle">28 Dec</text>
 <path d="M70 436.5H772" stroke="#3d444d"/>
 </svg>
