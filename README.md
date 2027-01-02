@@ -5,26 +5,26 @@ ting for claude
 ## My Claude token usage
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cards/usage-dark-c8f90b2e1a.svg">
-  <source media="(prefers-color-scheme: light)" srcset="cards/usage-light-c8f90b2e1a.svg">
-  <img alt="Claude token usage card with total tokens, a split by model and tokens per week" src="cards/usage-light-c8f90b2e1a.svg" width="800">
+  <source media="(prefers-color-scheme: dark)" srcset="cards/usage-dark-d679e7ea66.svg">
+  <source media="(prefers-color-scheme: light)" srcset="cards/usage-light-d679e7ea66.svg">
+  <img alt="Claude token usage card with total tokens, a split by model and tokens per week" src="cards/usage-light-d679e7ea66.svg" width="800">
 </picture>
 
 <!-- usage:start -->
 | Model | Input | Output | Cache write | Cache read | Total | At API prices |
 |---|---:|---:|---:|---:|---:|---:|
 | Opus 5.6 | 143,109 | 6,370,060 | 79,142,614 | 916,627,633 | 1,002,283,416 | $724.74 |
-| Opus 5.5 | 39,549 | 5,213,155 | 20,218,951 | 819,982,005 | 845,453,660 | $430.17 |
+| Opus 5.5 | 39,559 | 5,215,412 | 20,222,724 | 820,473,225 | 845,950,920 | $430.34 |
 | Fable 5.2 | 340 | 796,331 | 3,230,888 | 66,938,456 | 70,966,015 | $96.94 |
 | Haiku 5.5 | 9,399,484 | 760,490 | 467,358 | 597,240 | 11,224,572 | $3.11 |
 | Sonnet 5.6 | 28 | 16,929 | 121,941 | 1,056,201 | 1,195,099 | $0.58 |
-| **All models** | **9,582,510** | **13,156,965** | **103,181,752** | **1,805,201,535** | **1,931,122,762** | **$1,255.54** |
+| **All models** | **9,582,520** | **13,159,222** | **103,185,525** | **1,805,692,755** | **1,931,620,022** | **$1,255.72** |
 
 | Week starting | Tokens |
 |---|---:|
 | 28 Dec 2026 | 1,016,464,817 |
 | 21 Dec 2026 | 4,768,115 |
-| 14 Dec 2026 | 323,323,370 |
+| 14 Dec 2026 | 323,820,630 |
 | 7 Dec 2026 | 3,537,304 |
 | 30 Nov 2026 | 190,056,000 |
 | 23 Nov 2026 | 144,608,409 |
@@ -33,7 +33,7 @@ ting for claude
 | 2 Nov 2026 | 141,714,255 |
 | 21 Sep 2026 | 35,181,773 |
 
-Updated 30 Dec 2026 from 15 sessions.
+Updated 2 Jan 2027 from 15 sessions.
 <!-- usage:end -->
 
 ### What the numbers mean

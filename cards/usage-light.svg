@@ -7,9 +7,9 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 </style>
 <rect x="0.5" y="0.5" width="799" height="475" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="28" y="44" class="t" font-size="16" font-weight="600">Claude token usage</text>
-<text x="772" y="44" class="m" font-size="12" text-anchor="end">Updated 30 Dec 2026</text>
+<text x="772" y="44" class="m" font-size="12" text-anchor="end">Updated 2 Jan 2027</text>
 <text x="28" y="116" class="t" font-size="52" font-weight="600" letter-spacing="-0.5">1.93B</text>
-<text x="28" y="142" class="m" font-size="13">1,931,122,762 tokens since 24 Sep 2026</text>
+<text x="28" y="142" class="m" font-size="13">1,931,620,022 tokens since 24 Sep 2026</text>
 <text x="340" y="82" class="m" font-size="12">Input</text>
 <text x="340" y="106" class="t" font-size="20" font-weight="600">9.58M</text>
 <text x="485" y="82" class="m" font-size="12">Output</text>
@@ -19,17 +19,17 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <text x="340" y="130" class="m" font-size="12">Cache read</text>
 <text x="340" y="154" class="t" font-size="20" font-weight="600">1.81B</text>
 <text x="485" y="130" class="m" font-size="12">At API prices</text>
-<text x="485" y="154" class="t" font-size="20" font-weight="600">$1,255.54</text>
+<text x="485" y="154" class="t" font-size="20" font-weight="600">$1,255.72</text>
 <text x="630" y="130" class="m" font-size="12">Sessions</text>
 <text x="630" y="154" class="t" font-size="20" font-weight="600">15</text>
 <path d="M28 180.5H772" stroke="#eaeef2"/>
 <text x="28" y="208" class="t" font-size="13" font-weight="600">By model</text>
 <clipPath id="bar"><rect x="28" y="220" width="744" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="28" y="220" width="703.59" height="8" fill="#f47230"/>
-<rect x="733.59" y="220" width="3" height="8" fill="#257de0"/>
-<rect x="738.59" y="220" width="4.29" height="8" fill="#00b894"/>
-<rect x="744.88" y="220" width="27.12" height="8" fill="#8c959f"/>
+<rect x="28" y="220" width="703.6" height="8" fill="#f47230"/>
+<rect x="733.6" y="220" width="3" height="8" fill="#257de0"/>
+<rect x="738.6" y="220" width="4.29" height="8" fill="#00b894"/>
+<rect x="744.89" y="220" width="27.11" height="8" fill="#8c959f"/>
 </g>
 <rect x="28" y="241" width="10" height="10" rx="2" fill="#f47230"/>
 <text x="44" y="250" class="t" font-size="13">Opus</text>
@@ -63,7 +63,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <path d="M496.75 436 V430.49 A4 4 0 0 1 500.75 426.49 H516.75 A4 4 0 0 1 520.75 430.49 V436 Z" fill="#f47230"/>
 <text x="508.75" y="454" class="m" font-size="11" text-anchor="middle">30 Nov</text>
 <text x="567.25" y="454" class="m" font-size="11" text-anchor="middle">7 Dec</text>
-<path d="M613.75 436 V423.88 A4 4 0 0 1 617.75 419.88 H633.75 A4 4 0 0 1 637.75 423.88 V436 Z" fill="#f47230"/>
+<path d="M613.75 436 V423.85 A4 4 0 0 1 617.75 419.85 H633.75 A4 4 0 0 1 637.75 423.85 V436 Z" fill="#f47230"/>
 <text x="625.75" y="454" class="m" font-size="11" text-anchor="middle">14 Dec</text>
 <text x="684.25" y="454" class="m" font-size="11" text-anchor="middle">21 Dec</text>
 <path d="M730.75 436 V389.59 A4 4 0 0 1 734.75 385.59 H750.75 A4 4 0 0 1 754.75 389.59 V436 Z" fill="#f47230"/>
