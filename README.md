@@ -5,24 +5,24 @@ ting for claude
 ## My Claude token usage
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cards/usage-dark-d679e7ea66.svg">
-  <source media="(prefers-color-scheme: light)" srcset="cards/usage-light-d679e7ea66.svg">
-  <img alt="Claude token usage card with total tokens, a split by model and tokens per week" src="cards/usage-light-d679e7ea66.svg" width="800">
+  <source media="(prefers-color-scheme: dark)" srcset="cards/usage-dark-bc7a9ba98b.svg">
+  <source media="(prefers-color-scheme: light)" srcset="cards/usage-light-bc7a9ba98b.svg">
+  <img alt="Claude token usage card with total tokens, a split by model and tokens per week" src="cards/usage-light-bc7a9ba98b.svg" width="800">
 </picture>
 
 <!-- usage:start -->
 | Model | Input | Output | Cache write | Cache read | Total | At API prices |
 |---|---:|---:|---:|---:|---:|---:|
-| Opus 5.6 | 143,109 | 6,370,060 | 79,142,614 | 916,627,633 | 1,002,283,416 | $724.74 |
-| Opus 5.5 | 39,559 | 5,215,412 | 20,222,724 | 820,473,225 | 845,950,920 | $430.34 |
+| Opus 5.6 | 149,675 | 8,089,638 | 92,559,423 | 968,917,598 | 1,069,716,334 | $838.95 |
+| Opus 5.5 | 46,010 | 5,230,047 | 21,826,458 | 829,083,207 | 856,185,722 | $445.21 |
 | Fable 5.2 | 340 | 796,331 | 3,230,888 | 66,938,456 | 70,966,015 | $96.94 |
-| Haiku 5.5 | 9,399,484 | 760,490 | 467,358 | 597,240 | 11,224,572 | $3.11 |
+| Haiku 5.5 | 10,221,963 | 826,059 | 467,358 | 597,240 | 12,112,620 | $3.23 |
 | Sonnet 5.6 | 28 | 16,929 | 121,941 | 1,056,201 | 1,195,099 | $0.58 |
-| **All models** | **9,582,520** | **13,159,222** | **103,185,525** | **1,805,692,755** | **1,931,620,022** | **$1,255.72** |
+| **All models** | **10,418,016** | **14,959,004** | **118,206,068** | **1,866,592,702** | **2,010,175,790** | **$1,384.91** |
 
 | Week starting | Tokens |
 |---|---:|
-| 28 Dec 2026 | 1,016,464,817 |
+| 28 Dec 2026 | 1,095,020,585 |
 | 21 Dec 2026 | 4,768,115 |
 | 14 Dec 2026 | 323,820,630 |
 | 7 Dec 2026 | 3,537,304 |

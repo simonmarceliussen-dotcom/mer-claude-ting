@@ -1,36 +1,36 @@
 {
-  "updated": "2027-01-02T09:16:02.504Z",
+  "updated": "2027-01-02T12:29:13.028Z",
   "timezone": "Europe/Oslo",
   "since": "2026-09-24",
   "sessions": 15,
   "totals": {
-    "tokens": 1931620022,
-    "input": 9582520,
-    "output": 13159222,
-    "cacheWrite": 103185525,
-    "cacheRead": 1805692755,
-    "costUSD": 1255.72
+    "tokens": 2010175790,
+    "input": 10418016,
+    "output": 14959004,
+    "cacheWrite": 118206068,
+    "cacheRead": 1866592702,
+    "costUSD": 1384.91
   },
   "models": [
     {
       "id": "claude-opus-5-6",
       "label": "Opus 5.6",
-      "tokens": 1002283416,
-      "input": 143109,
-      "output": 6370060,
-      "cacheWrite": 79142614,
-      "cacheRead": 916627633,
-      "costUSD": 724.74
+      "tokens": 1069716334,
+      "input": 149675,
+      "output": 8089638,
+      "cacheWrite": 92559423,
+      "cacheRead": 968917598,
+      "costUSD": 838.95
     },
     {
       "id": "claude-opus-5-5",
       "label": "Opus 5.5",
-      "tokens": 845950920,
-      "input": 39559,
-      "output": 5215412,
-      "cacheWrite": 20222724,
-      "cacheRead": 820473225,
-      "costUSD": 430.34
+      "tokens": 856185722,
+      "input": 46010,
+      "output": 5230047,
+      "cacheWrite": 21826458,
+      "cacheRead": 829083207,
+      "costUSD": 445.21
     },
     {
       "id": "claude-fable-5-2",
@@ -45,12 +45,12 @@
     {
       "id": "claude-haiku-5-5",
       "label": "Haiku 5.5",
-      "tokens": 11224572,
-      "input": 9399484,
-      "output": 760490,
+      "tokens": 12112620,
+      "input": 10221963,
+      "output": 826059,
       "cacheWrite": 467358,
       "cacheRead": 597240,
-      "costUSD": 3.11
+      "costUSD": 3.23
     },
     {
       "id": "claude-sonnet-5-6",
@@ -66,11 +66,11 @@
   "weeks": [
     {
       "start": "2026-12-28",
-      "tokens": 1016464817,
+      "tokens": 1095020585,
       "byModel": {
-        "claude-opus-5-5": 5745025,
-        "claude-haiku-5-5": 7241277,
-        "claude-opus-5-6": 1002283416,
+        "claude-opus-5-5": 15979827,
+        "claude-haiku-5-5": 8129325,
+        "claude-opus-5-6": 1069716334,
         "claude-sonnet-5-6": 1195099
       }
     },
